@@ -37,6 +37,9 @@
 - 메인페이지 메인그래프 추가
 - 팀별페이지 팀선택 ui개선, 데이터프레임 api수정
 
+#### 2024.01.16
+- 이번 달에 소비가 없어 0원인 상황이면 amount 값이 null이라서, toLocaleString에서 오류가 발생
+
 #### Problem
 - ec2에서 git clone 후 npm run build시 index.html 생성 안됨 -> local에서 build 후 FTP 이용해서 build 파일 ec2로 전송함
 
